@@ -1,17 +1,17 @@
-# 🎭 Emotion-Aware System
+# Emotion-Aware System
 
 An intelligent system that detects user emotions in real-time through facial recognition and responds dynamically by adjusting system settings and providing contextual feedback.
 
-## 📋 Features
+##  Features
 
 - **Real-time Emotion Detection**: Uses FER (Facial Emotion Recognition) to detect 7 emotions:
-  - Happy 😊
-  - Sad 😢
-  - Angry 😠
-  - Fear 😨
-  - Surprise 😮
-  - Disgust 🤮
-  - Neutral 😐
+  - Happy 
+  - Sad 
+  - Angry
+  - Fear 
+  - Surprise
+  - Disgust 
+  - Neutral 
 
 - **Dynamic System Response**: 
   - Automatically adjusts desktop theme (light/dark mode)
@@ -32,7 +32,7 @@ An intelligent system that detects user emotions in real-time through facial rec
 
 ---
 
-## 🔧 Prerequisites
+##  Prerequisites
 
 Before running this project, ensure you have:
 
@@ -44,7 +44,7 @@ Before running this project, ensure you have:
 
 ---
 
-## 📦 Installation
+##  Installation
 
 ### 1. Clone the Repository
 
@@ -104,7 +104,7 @@ npm start
 
 ---
 
-## 🚀 Running the Project
+## Running the Project
 
 ### Option 1: Main Detection Loop (Recommended for Demo)
 
@@ -157,7 +157,7 @@ Then visit: `http://localhost:3000`
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 Emotion-Aware-System/
@@ -208,7 +208,7 @@ Emotion-Aware-System/
 
 ---
 
-## ⚙️ Configuration
+##  Configuration
 
 ### Camera Selection
 
@@ -238,7 +238,7 @@ If using multiple cameras:
 
 ---
 
-## 🎯 Usage Example
+##  Usage Example
 
 ### Basic Run
 
@@ -262,7 +262,7 @@ Press `q` in the camera window or use `Ctrl+C`
 
 ---
 
-## 🔍 Troubleshooting
+##  Troubleshooting
 
 ### Issue: "ModuleNotFoundError: No module named 'fer'"
 
@@ -313,7 +313,7 @@ git lfs pull
 
 ---
 
-## 📊 Output & Logging
+##  Output & Logging
 
 Detected emotions and system states are logged to files in the `data/` directory with:
 - Emotion type
@@ -323,7 +323,7 @@ Detected emotions and system states are logged to files in the `data/` directory
 
 ---
 
-## 🤝 System Actions
+##  System Actions
 
 When an emotion is detected, the system can:
 
@@ -342,7 +342,7 @@ When an emotion is detected, the system can:
 
 ---
 
-## 📚 Technologies Used
+## Technologies Used
 
 - **Python 3.8+**
 - **OpenCV** - Computer vision
@@ -354,7 +354,7 @@ When an emotion is detected, the system can:
 
 ---
 
-## 🎓 For Your Professor
+## For Your Professor
 
 To run the complete demo:
 
@@ -388,7 +388,7 @@ To run the complete demo:
 
 ---
 
-## 📝 Notes
+## Notes
 
 - First run may take time due to model loading
 - Ensure good lighting for accurate emotion detection
@@ -397,13 +397,13 @@ To run the complete demo:
 
 ---
 
-## 📧 Support
+##  Support
 
 For issues or questions, refer to the code comments or check individual module docstrings.
 
 ---
 
-## 📄 License
+##  License
 
 This project is for educational purposes. All rights reserved.
 
