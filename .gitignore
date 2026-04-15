@@ -1,0 +1,41 @@
+# ---- Python environments ----
+venv/
+.venv/
+env/
+ENV/
+
+# ---- Python caches / build ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# ---- Runtime / local data ----
+*.log
+*.tmp
+*.cache
+*.db
+data/emotion.db
+cap_*
+
+# ---- Node ----
+node_modules/
+coverage/
+
+# ---- Env files ----
+.env
+.env.*
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

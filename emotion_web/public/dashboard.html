@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Emotion Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="center">
+
+<div class="dashboard">
+    <video id="video" autoplay muted></video>
+
+    <div id="emotionBox" class="emotion-box">
+        <span id="emoji">😐</span>
+    </div>
+
+    <h2 id="emotionText">Emotion: ---</h2>
+    <p id="message">Click Start to begin detection</p>
+    
+    <div class="controls">
+        <button id="startBtn" class="btn btn-start">▶ Start Detection</button>
+        <button id="stopBtn" class="btn btn-stop" disabled>⏹ Stop & View Results</button>
+    </div>
+    
+    <div id="detectionCount" class="detection-info">
+        Emotions captured: <span id="count">0</span>
+    </div>
+</div>
+
+<script defer src="https://cdn.jsdelivr.net/npm/face-api.js@0.22.2/dist/face-api.min.js"></script>
+<script defer src="script.js"></script>
+
+</body>
+</html>
+

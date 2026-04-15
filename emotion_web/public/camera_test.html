@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<body style="background:black; display:flex; justify-content:center; align-items:center; height:100vh;">
+<video id="video" autoplay playsinline width="500"></video>
+
+<script>
+const video = document.getElementById("video");
+
+navigator.mediaDevices.getUserMedia({ video: true })
+.then(stream => {
+    video.srcObject = stream;
+})
+.catch(err => {
+    console.error("Camera error:", err);
+    alert("Camera not accessible");
+});
+</script>
+</body>
+</html>

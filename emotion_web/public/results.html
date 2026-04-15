@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Emotion Results & Solutions</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<!-- Top Menu Bar -->
+<nav class="top-menu">
+    <div class="menu-item" onclick="startBreathing()">
+        <span></span> Breathing Exercise
+    </div>
+    <div class="menu-item" onclick="playMusic()">
+        <span></span> Mood Music
+    </div>
+    <div class="menu-item" onclick="showQuote()">
+        <span></span> Motivation
+    </div>
+    <div class="menu-item" onclick="startJournal()">
+        <span></span> Quick Journal
+    </div>
+</nav>
+
+<div class="results-container">
+    <header class="results-header">
+        <h1>Your Emotion Analysis</h1>
+        <p id="sessionDate"></p>
+    </header>
+
+    <!-- Current Emotion Section -->
+    <section class="current-emotion-section">
+        <div id="mainEmotionBox" class="main-emotion-box">
+            <span id="mainEmoji" class="main-emoji">😐</span>
+            <h2 id="mainEmotion">Analyzing...</h2>
+        </div>
+    </section>
+
+    <!-- Solutions Section -->
+    <section class="solutions-section">
+        <h2>Recommended Solutions</h2>
+        <div id="solutionsContainer" class="solutions-grid">
+            <!-- Solutions will be inserted here -->
+        </div>
+    </section>
+
+    <!-- Emotion History Chart -->
+    <section class="chart-section">
+        <h2>Your Emotion Journey</h2>
+        <div class="chart-container">
+            <canvas id="emotionChart"></canvas>
+        </div>
+    </section>
+
+    <!-- Emotion Distribution -->
+    <section class="chart-section">
+        <h2>Emotion Distribution</h2>
+        <div class="chart-container-small">
+            <canvas id="pieChart"></canvas>
+        </div>
+    </section>
+
+
+
+    <!-- Breathing Modal -->
+    <div id="breathingModal" class="modal">
+        <div class="modal-content breathing-modal">
+            <span class="close-btn" onclick="closeBreathing()">&times;</span>
+            <h2>Breathing Exercise</h2>
+            <div id="breathCircle" class="breath-circle">
+                <span id="breathText">Ready</span>
+            </div>
+            <button id="startBreathBtn" class="btn btn-start" onclick="beginBreathing()">Start</button>
+        </div>
+    </div>
+
+    <!-- Quote Modal -->
+    <div id="quoteModal" class="modal">
+        <div class="modal-content quote-modal">
+            <span class="close-btn" onclick="closeQuote()">&times;</span>
+            <p id="quoteText" class="quote-text">"Loading..."</p>
+            <p id="quoteAuthor" class="quote-author">- Author</p>
+        </div>
+    </div>
+
+    <!-- Journal Modal -->
+    <div id="journalModal" class="modal">
+        <div class="modal-content journal-modal">
+            <span class="close-btn" onclick="closeJournal()">&times;</span>
+            <h2>Quick Journal</h2>
+            <textarea id="journalText" placeholder="How are you feeling right now? Write your thoughts..."></textarea>
+            <button class="btn btn-start" onclick="saveJournal()">Save Entry</button>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <div class="nav-buttons">
+        <a href="dashboard.html" class="btn btn-start">← Back to Detection</a>
+        <button class="btn btn-stop" onclick="clearHistory()">Clear History</button>
+    </div>
+</div>
+
+<script src="results.js"></script>
+
+</body>
+</html>
